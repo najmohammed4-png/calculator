@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Calculator</title>
+</head>
+<body>
+
+  <h3>Calculator</h3>
+
+  <input type="text" id="display" readonly><br><br>
+
+  <button onclick="display.value=''">C</button>
+  <button onclick="display.value=display.value.slice(0,-1)">DEL</button>
+  <button onclick="display.value+='/'">÷</button>
+  <button onclick="display.value+='*'">×</button><br>
+
+  <button onclick="display.value+='7'">7</button>
+  <button onclick="display.value+='8'">8</button>
+  <button onclick="display.value+='9'">9</button>
+  <button onclick="display.value+='-'">−</button><br>
+
+  <button onclick="display.value+='4'">4</button>
+  <button onclick="display.value+='5'">5</button>
+  <button onclick="display.value+='6'">6</button>
+  <button onclick="display.value+='+'">+</button><br>
+
+  <button onclick="display.value+='1'">1</button>
+  <button onclick="display.value+='2'">2</button>
+  <button onclick="display.value+='3'">3</button>
+  <button onclick="try { let r = eval(display.value); display.value = isFinite(r) ? r : 'Error'; } catch(e) { display.value = 'Error'; }">=</button><br>
+
+  <button onclick="display.value+='0'">0</button>
+  <button onclick="display.value+='.'">.</button>
+
+</body>
+</html>
